@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/jokelord45/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/jokelord45/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 
-Entry for the make.fun bounty [The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?ref=jokelord50): one funny line, at most 280 characters, in the bed's own voice, written to `/output/entry.txt`.
+Entry for the make.fun bounty [The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?ref=jokelord50): one funny line (171 characters, at most 280), in the bed's own voice — the fitted sheet stayed on all four corners and the pillow snitched to the alarm — written to `/output/entry.txt`.
 
 ## Run it
 
